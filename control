@@ -1,0 +1,9 @@
+Package: com.user.bigicons
+Name: BigIcons
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: Big icons tweak
+Maintainer: User
+Author: User
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
