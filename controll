@@ -1,9 +1,9 @@
-Package: com.yourname.iconscaler
-Name: IconScaler
+Package: com.trakpvRepo.iconscaler
+Name: BigIcons
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Description: A simple tweak to scale home screen icons on iOS 18+ (rootless/roothide).
-Maintainer: Your Name
-Author: Your Name
+Maintainer: trakovRepo
+Author: trakovRepo
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 18.0)
